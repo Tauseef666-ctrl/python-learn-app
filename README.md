@@ -32,7 +32,7 @@ No server. No ads. No account needed. Just you, your device, and Python.
 
 ### Android APK
 
-**[⬇ Download Python-learn-app.apk](releases/python-learn-app.apk)** (5.6 MB)
+**[⬇ Download Python-learn-app.apk](https://github.com/Tauseef666-ctrl/python-learn-app/releases/download/v1.0.0/python-learn-app.apk)** (5.6 MB)
 
 > Enable "Install from unknown sources" in your Android settings if prompted.
 
