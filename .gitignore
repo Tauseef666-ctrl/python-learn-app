@@ -39,13 +39,13 @@ logs/
 *.tmp
 *.bak
 
-# Large files - use Git LFS for these
-*.apk
-*.zip
-*.aab
-
 # Trashed / temp files
 .trashed-*
 
 # Vite cache
 .vite/
+
+# APK only outside releases/
+*.apk
+!releases/*.apk
+python-app-sounds.zip
