@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/screenshot.png" alt="Python Learn App" width="300"/>
+<img src="logo.png" alt="Python Learn App" width="300"/>
 
 # Python 💻
 
@@ -110,7 +110,7 @@ Open `http://localhost:5173` in your browser — the full app runs in-browser vi
 
 | Splash | Home | Code Editor |
 |:---:|:---:|:---:|
-| <img src="screenshots/screenshot.png" width="200"/> | Dashboard with XP & chapters | Run Python in-app |
+| Terminal boot animation | Dashboard with XP & chapters | Run Python in-app |
 
 </div>
 
